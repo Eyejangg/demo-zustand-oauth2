@@ -1,0 +1,6 @@
+# Dependencies
+node_modules
+
+# Environment (มีค่าลับ — ห้าม push)
+.env
+.env.local

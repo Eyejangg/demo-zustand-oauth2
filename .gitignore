@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# Environment (มีค่าลับ — ห้าม push)
+.env
+.env.local
+
+# Build
+dist
+dist-ssr
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode
+.idea
